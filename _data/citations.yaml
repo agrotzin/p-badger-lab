@@ -958,7 +958,7 @@
   publisher: Alzheimer's & Dementia
   date: '2025-01-09'
   link: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11714510/
-  orcid: 0000-0001-7852-9244
+  orcid: 0000-0002-0253-4116
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1186/s13229-024-00624-2
@@ -2963,7 +2963,8 @@
   file: orcid.yaml
 - id: doi:10.1002/eat.22351
   title: "The benefits of using semi\u2010continuous and continuous models to analyze\
-    \ binge eating data: A <scp>M</scp>onte <scp>C</scp>arlo investigation"
+    \ binge eating data: A\n                    <scp>M</scp>\n                   \
+    \ onte\n                    <scp>C</scp>\n                    arlo investigation"
   authors:
   - Andrew Grotzinger
   - Tom Hildebrandt
@@ -2972,6 +2973,73 @@
   date: '2014-09-05'
   link: https://doi.org/hbk73b
   orcid: 0000-0001-7852-9244
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/s10519-026-10286-w
+  title: 'Correction: Uncovering the Role of Biological Sex in the Divergent Genetic
+    Profiles of Early and Late-Diagnosed Autism'
+  authors:
+  - Sophie Breunig
+  - Lukas Schaffer
+  - Jeremy Lawrence
+  - Alexander Sheppard
+  - Andrew Grotzinger
+  publisher: Behavior Genetics
+  date: '2026-09-23'
+  link: https://doi.org/hckqxj
+  orcid: 0000-0001-6594-0587
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1007/s10519-026-10281-1
+  title: Uncovering the Role of Biological Sex in the Divergent Genetic Profiles of
+    Early and Late-Diagnosed Autism
+  authors:
+  - Sophie Breunig
+  - Lukas Schaffer
+  - Jeremy Lawrence
+  - Alexander Sheppard
+  - Andrew Grotzinger
+  publisher: Behavior Genetics
+  date: '2026-08-27'
+  link: https://doi.org/hcg8ks
+  orcid: 0000-0001-6594-0587
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1371/journal.pgen.1012328
+  title: Immune markers mediate genetic relationships between immune diseases and
+    psychiatric disorders
+  authors:
+  - Sophie Breunig
+  - Kristen M. Kelly
+  - Lukas S. Schaffer
+  - Jeremy M. Lawrence
+  - Younga Heather Lee
+  - Elizabeth W. Karlson
+  - Andrew D. Grotzinger
+  publisher: PLOS Genetics
+  date: '2026-09-30'
+  link: https://doi.org/hcmjsz
+  orcid: 0000-0001-6594-0587
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1016/j.jaac.2026.09.011
+  title: Disambiguating Maternal versus Fetal Etiological Pathways Linking Perinatal
+    and Neurodevelopmental Outcomes
+  authors:
+  - Lukas S. Schaffer
+  - Amir Sariaslan
+  - Jeremy M. Lawrence
+  - Sophie Breunig
+  - Isabelle F. Foote
+  - Michel G. Nivard
+  - Anna Gui
+  - Angelica Ronald
+  - Pekka Martikainen
+  - Andrew D. Grotzinger
+  publisher: Journal of the American Academy of Child &amp; Adolescent Psychiatry
+  date: '2026-09-01'
+  link: https://doi.org/hckqxk
+  orcid: 0000-0002-0253-4116
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.64898/2026.03.02.26347449
@@ -3006,7 +3074,7 @@
   publisher: Nature Communications
   date: '2026-02-21'
   link: https://doi.org/hbp92j
-  orcid: 0000-0001-6594-0587
+  orcid: 0000-0002-0253-4116
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1101/2024.07.18.24310651
@@ -3024,5 +3092,109 @@
   date: '2024-07-19'
   link: https://doi.org/g953vd
   orcid: 0000-0001-6594-0587
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2024.11.06.622274
+  title: 'Lifetime brain atrophy estimated from a single MRI: measurement characteristics
+    and genome-wide correlates'
+  authors:
+  - "Anna E. F\xFCrtjes"
+  - Isabelle F. Foote
+  - Charley Xia
+  - Gail Davies
+  - Joanna Moodie
+  - Adele Taylor
+  - David C. Liewald
+  - Paul Redmond
+  - Janie Corley
+  - Andrew M. McIntosh
+  - Heather C. Whalley
+  - "Susana Mu\xF1oz Maniega"
+  - "Maria Vald\xE9s Hern\xE1ndez"
+  - Ellen Backhouse
+  - Karen Ferguson
+  - Mark E. Bastin
+  - Joanna Wardlaw
+  - Javier de la Fuente
+  - Andrew D. Grotzinger
+  - Michelle Luciano
+  - W. David Hill
+  - Ian J. Deary
+  - Elliot M. Tucker-Drob
+  - Simon R. Cox
+  publisher: openRxiv
+  date: '2024-11-07'
+  link: https://doi.org/hcw7wd
+  orcid: 0000-0002-0253-4116
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2024.07.24.24310923
+  title: Uncovering the multivariate genetic architecture of frailty with genomic
+    structural equation modelling
+  authors:
+  - Isabelle F Foote
+  - Jonny P Flint
+  - "Anna E F\xFCrtjes"
+  - Donncha S Mullin
+  - John D Fisk
+  - Tobias K Karakach
+  - Andrew Rutenberg
+  - Nicholas G Martin
+  - Michelle K Lupton
+  - David J Llewellyn
+  - Janice M Ranson
+  - Simon R Cox
+  - Michelle Luciano
+  - Kenneth Rockwood
+  - Andrew D Grotzinger
+  publisher: openRxiv
+  date: '2024-07-24'
+  link: https://doi.org/hcw7wf
+  orcid: 0000-0002-0253-4116
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2024.06.07.24308616
+  title: Characterizing Genetic Pathways Unique to Autism Spectrum Disorder at Multiple
+    Levels of Biological Analysis
+  authors:
+  - Lukas S. Schaffer
+  - Sophie Breunig
+  - Jeremy M. Lawrence
+  - Isabelle F. Foote
+  - Andrew D. Grotzinger
+  publisher: openRxiv
+  date: '2024-06-09'
+  link: https://doi.org/g953vg
+  orcid: 0000-0002-0253-4116
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2023.08.02.23293439
+  title: Examining Differences in the Genetic and Functional Architecture of ADHD
+    Diagnosed in Childhood and Adulthood
+  authors:
+  - Sophie Breunig
+  - Jeremy M. Lawrence
+  - Isabelle F. Foote
+  - Hannah J. Gebhardt
+  - Erik G. Willcutt
+  - Andrew D. Grotzinger
+  publisher: openRxiv
+  date: '2023-08-07'
+  link: https://doi.org/g953vk
+  orcid: 0000-0002-0253-4116
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.1101/2023.04.29.23289281
+  title: Genomic SEM Applied to Explore Etiological Divergences in Bipolar Subtypes
+  authors:
+  - Jeremy M. Lawrence
+  - Sophie Breunig
+  - Isabelle F. Foote
+  - Connor B. Tallis
+  - Andrew D. Grotzinger
+  publisher: openRxiv
+  date: '2023-05-09'
+  link: https://doi.org/g953vm
+  orcid: 0000-0002-0253-4116
   plugin: orcid.py
   file: orcid.yaml
